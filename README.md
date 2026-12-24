@@ -73,9 +73,9 @@ Listeners: View Results Tree and Summary Report.
 | single post | 50 | 31 | 26 | 62 | 0.00% | 12.7/sec |
 | TOTAL | 100 | 60 | 26 | 824 | 0.00% | 21.0/sec |
 
-![Summary Report](<results/summary report.png>)
+![Summary Report](<API Testing/results/summary report.png>)
 
-![View Results Tree](<results/tree result.png>)
+![View Results Tree](<API Testing/results/tree result.png>)
 
 ### Analysis
 
