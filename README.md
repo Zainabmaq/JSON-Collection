@@ -42,9 +42,9 @@ JSONPlaceholder only simulates POST, PUT and DELETE. It sends a realistic respon
 
 All 19 tests passed, with 0 failed and 0 errors. The average response time was 426 ms.
 
-![Postman run](<results/postman run.png>)
+![Postman run](<API Testing/results/postman run.png>)
 
-![Postman run, remaining requests](<results/postman run2.png>)
+![Postman run, remaining requests](<API Testing/results/postman run2.png>)
 
 ## JMeter load test
 
